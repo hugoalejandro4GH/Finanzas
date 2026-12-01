@@ -11584,6 +11584,18 @@
           ],
           "itemCount": 5,
           "lugar": "Pampers Srl"
+        },
+        {
+          "id": "c1796159126447",
+          "nombre": "Gasto",
+          "fecha": "2026-12-01",
+          "persona": "Hogar",
+          "total": 1400,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Gasto"
         }
       ],
       "items": [
@@ -11667,6 +11679,19 @@
           "cant": 1,
           "uni": "un",
           "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i1796159126447",
+          "compId": "c1796159126447",
+          "item": "Torta frita",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1400,
+          "cant": 2,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Gasto",
+          "obs": ""
         }
       ]
     }
