@@ -682,7 +682,7 @@
           "nombre": "Tarjeta",
           "fecha": "2026-09-15",
           "persona": "Hogar",
-          "total": 31000,
+          "total": 31600,
           "cats": [
             "Inversión"
           ],
@@ -3480,7 +3480,7 @@
           "nombre": "Santander Río",
           "fecha": "2026-10-08",
           "persona": "Hogar",
-          "total": 9284.5,
+          "total": 9464.2,
           "cats": [
             "Tarjetas"
           ],
@@ -11339,9 +11339,9 @@
           "desc": "Agua",
           "mon": "ARS",
           "monto": 28421.82,
-          "vto": 2,
-          "obs": "Cuota de octubre 2026",
-          "estado": "pendiente"
+          "vto": 4,
+          "obs": "Cuota de noviembre 2026",
+          "estado": "confirmado"
         },
         {
           "id": 1795623109974.7676,
