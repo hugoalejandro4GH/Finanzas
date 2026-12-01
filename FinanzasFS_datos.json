@@ -11382,10 +11382,10 @@
           "tipo": "Fijo",
           "desc": "Internet + Flow",
           "mon": "ARS",
-          "monto": 93506,
-          "vto": 2,
+          "monto": 95410,
+          "vto": 1,
           "obs": "",
-          "estado": "pendiente"
+          "estado": "confirmado"
         },
         {
           "id": 1795623109974.5635,
