@@ -11549,8 +11549,35 @@
         }
       ],
       "ir": [],
-      "comps": [],
-      "items": []
+      "comps": [
+        {
+          "id": "c1796128236971",
+          "nombre": "Gasto",
+          "fecha": "2026-12-01",
+          "persona": "Hogar",
+          "total": 1000,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Gasto"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1796128236971",
+          "compId": "c1796128236971",
+          "item": "Turrones",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1000,
+          "cant": 3,
+          "uni": "unidad",
+          "marca": "Arcor",
+          "lugar": "Gasto",
+          "obs": ""
+        }
+      ]
     }
   },
   "agenda": {
