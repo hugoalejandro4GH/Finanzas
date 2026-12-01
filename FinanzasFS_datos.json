@@ -11301,16 +11301,6 @@
           "estado": "pendiente"
         },
         {
-          "id": 1795623109974.9988,
-          "cat": "Educación",
-          "tipo": "Fijo",
-          "desc": "Inglés Clarisa",
-          "mon": "ARS",
-          "monto": 30000,
-          "vto": 10,
-          "estado": "pendiente"
-        },
-        {
           "id": 1795623109974.8,
           "cat": "Vivienda",
           "tipo": "Fijo",
