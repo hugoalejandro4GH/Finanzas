@@ -11561,6 +11561,17 @@
           ],
           "itemCount": 1,
           "lugar": "Gasto"
+        },
+        {
+          "id": "c1796128307432",
+          "nombre": "Internet + Flow",
+          "fecha": "2026-12-01",
+          "persona": "Ambos",
+          "total": 95410,
+          "cats": [
+            "Servicios"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -11576,6 +11587,14 @@
           "marca": "Arcor",
           "lugar": "Gasto",
           "obs": ""
+        },
+        {
+          "id": "i1796128307432",
+          "compId": "c1796128307432",
+          "item": "Internet + Flow",
+          "cat": "Servicios",
+          "mon": "ARS",
+          "monto": 95410
         }
       ]
     }
@@ -11649,7 +11668,9 @@
       "1792282006986.932": true,
       "1792282006986.977": true
     },
-    "ag_2026_12": {}
+    "ag_2026_12": {
+      "1795623109974.4358": true
+    }
   },
   "lugares": [
     "Don Gastón",
