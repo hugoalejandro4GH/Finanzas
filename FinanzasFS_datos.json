@@ -11459,7 +11459,7 @@
           "monto": 15000,
           "vto": 10,
           "obs": "",
-          "estado": "pendiente"
+          "estado": "confirmado"
         },
         {
           "id": 1795623109974.3262,
@@ -11470,7 +11470,7 @@
           "monto": 14000,
           "vto": 3,
           "obs": "",
-          "estado": "pendiente"
+          "estado": "confirmado"
         },
         {
           "id": 1795623109974.8657,
