@@ -11371,10 +11371,10 @@
           "tipo": "Fijo",
           "desc": "Celular Clari",
           "mon": "ARS",
-          "monto": 41393.77,
-          "vto": 2,
+          "monto": 39508,
+          "vto": 1,
           "obs": "",
-          "estado": "pendiente"
+          "estado": "confirmado"
         },
         {
           "id": 1795623109974.4358,
