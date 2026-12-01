@@ -11566,12 +11566,24 @@
           "id": "c1796128307432",
           "nombre": "Internet + Flow",
           "fecha": "2026-12-01",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 95410,
           "cats": [
             "Servicios"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796159072866",
+          "nombre": "ticket_pastaspamp_01122026 (1)",
+          "fecha": "2026-12-01",
+          "persona": "Clarisa",
+          "total": 9350,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 5,
+          "lugar": "Pampers Srl"
         }
       ],
       "items": [
@@ -11595,6 +11607,66 @@
           "cat": "Servicios",
           "mon": "ARS",
           "monto": 95410
+        },
+        {
+          "id": "i17961590728660.14519268443934275",
+          "compId": "c1796159072866",
+          "item": "Pascualinas x6",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3350,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i17961590728660.34524294094216146",
+          "compId": "c1796159072866",
+          "item": "Empanadas para freír",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1700,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i17961590728660.7138393202722253",
+          "compId": "c1796159072866",
+          "item": "Empanadas para horno",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1700,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i17961590728660.17422243966459594",
+          "compId": "c1796159072866",
+          "item": "Fideo al huevo",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1300,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i17961590728660.6914873355924267",
+          "compId": "c1796159072866",
+          "item": "Fideo de espinaca",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1300,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Pampers Srl"
         }
       ]
     }
