@@ -8814,7 +8814,7 @@
           "id": "c1796204230815",
           "nombre": "ticket_dongaston_30112026",
           "fecha": "2026-11-30",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 46514.63,
           "cats": [
             "Alimentación"
@@ -11739,6 +11739,17 @@
             "Servicios"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796237683065",
+          "nombre": "Celular Ale",
+          "fecha": "2026-12-02",
+          "persona": "Ambos",
+          "total": 46480,
+          "cats": [
+            "Servicios"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -11843,6 +11854,14 @@
           "cat": "Servicios",
           "mon": "ARS",
           "monto": 39508
+        },
+        {
+          "id": "i1796237683065",
+          "compId": "c1796237683065",
+          "item": "Celular Ale",
+          "cat": "Servicios",
+          "mon": "ARS",
+          "monto": 46480
         }
       ]
     }
@@ -11918,7 +11937,8 @@
     },
     "ag_2026_12": {
       "1795623109974.4358": true,
-      "1795623109974.9438": true
+      "1795623109974.9438": true,
+      "1795623109974.5603": true
     }
   },
   "lugares": [
