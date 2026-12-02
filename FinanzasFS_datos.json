@@ -11762,6 +11762,17 @@
           ],
           "itemCount": 1,
           "lugar": "YPF Don Bosco"
+        },
+        {
+          "id": "c1796245348957",
+          "nombre": "Seguro Moto",
+          "fecha": "2026-12-02",
+          "persona": "Ambos",
+          "total": 18335,
+          "cats": [
+            "Transporte"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -11887,6 +11898,14 @@
           "marca": "YPF",
           "lugar": "YPF Don Bosco",
           "obs": "Influye descuento del 10%"
+        },
+        {
+          "id": "i1796245348957",
+          "compId": "c1796245348957",
+          "item": "Seguro Moto",
+          "cat": "Transporte",
+          "mon": "ARS",
+          "monto": 18335
         }
       ]
     }
@@ -11963,7 +11982,8 @@
     "ag_2026_12": {
       "1795623109974.4358": true,
       "1795623109974.9438": true,
-      "1795623109974.5603": true
+      "1795623109974.5603": true,
+      "1795623109974.2703": true
     }
   },
   "lugares": [
