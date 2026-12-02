@@ -8809,6 +8809,18 @@
           ],
           "itemCount": 1,
           "lugar": "Gasto"
+        },
+        {
+          "id": "c1796204230815",
+          "nombre": "ticket_dongaston_30112026",
+          "fecha": "2026-11-30",
+          "persona": "Clarisa",
+          "total": 46514.63,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 10,
+          "lugar": "Don Gastón"
         }
       ],
       "items": [
@@ -11242,6 +11254,126 @@
           "marca": "Arcor",
           "lugar": "Gasto",
           "obs": ""
+        },
+        {
+          "id": "i17962042308150.5790350167640087",
+          "compId": "c1796204230815",
+          "item": "Atún lomito al natural x170g",
+          "marca": "Bahía",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 7970,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.41063389945678685",
+          "compId": "c1796204230815",
+          "item": "Bananas ecuatorianas",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 9038.57,
+          "cant": 1.89,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.6055186281124737",
+          "compId": "c1796204230815",
+          "item": "Cebolla",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5653.35,
+          "cant": 1.53,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.5058872345286173",
+          "compId": "c1796204230815",
+          "item": "Kiwi",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 4254.52,
+          "cant": 0.5,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.4964026487079345",
+          "compId": "c1796204230815",
+          "item": "Morrón rojo",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3713.82,
+          "cant": 0.75,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.28693547950053655",
+          "compId": "c1796204230815",
+          "item": "Morrón verde",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3055.75,
+          "cant": 0.85,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.005326580019505922",
+          "compId": "c1796204230815",
+          "item": "Naranja",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2539.92,
+          "cant": 1.42,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.4615792429244744",
+          "compId": "c1796204230815",
+          "item": "Papas blancas",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5761.05,
+          "cant": 1.93,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.9270472468329113",
+          "compId": "c1796204230815",
+          "item": "Pote crema doble 200cc",
+          "marca": "Ilolay",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1985,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17962042308150.2679597638239316",
+          "compId": "c1796204230815",
+          "item": "Tomate perita",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2542.65,
+          "cant": 0.67,
+          "uni": "kg",
+          "lugar": "Don Gastón"
         }
       ]
     },
@@ -11601,7 +11733,7 @@
           "id": "c1796173757092",
           "nombre": "Celular Clari",
           "fecha": "2026-12-02",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 39508,
           "cats": [
             "Servicios"
@@ -12000,7 +12132,8 @@
     "Carrefour",
     "Pedigree",
     "Sertal",
-    "Tafirolito"
+    "Tafirolito",
+    "Bahía"
   ],
   "tarjetas": [
     {
