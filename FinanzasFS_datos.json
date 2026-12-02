@@ -11744,12 +11744,24 @@
           "id": "c1796237683065",
           "nombre": "Celular Ale",
           "fecha": "2026-12-02",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 46480,
           "cats": [
             "Servicios"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796237853035",
+          "nombre": "YPF Don Bosco",
+          "fecha": "2026-12-02",
+          "persona": "Hogar",
+          "total": 45000,
+          "cats": [
+            "Transporte"
+          ],
+          "itemCount": 1,
+          "lugar": "YPF Don Bosco"
         }
       ],
       "items": [
@@ -11862,6 +11874,19 @@
           "cat": "Servicios",
           "mon": "ARS",
           "monto": 46480
+        },
+        {
+          "id": "i1796237853035",
+          "compId": "c1796237853035",
+          "item": "Nafta Infinia",
+          "cat": "Transporte",
+          "mon": "ARS",
+          "monto": 45000,
+          "cant": 21.52,
+          "uni": "lt",
+          "marca": "YPF",
+          "lugar": "YPF Don Bosco",
+          "obs": "Influye descuento del 10%"
         }
       ]
     }
@@ -12020,7 +12045,8 @@
     "Corrientes",
     "Pampa",
     "Mercería",
-    "Farmacia Farmalife"
+    "Farmacia Farmalife",
+    "YPF Don Bosco"
   ],
   "marcas": [
     "Pamp",
