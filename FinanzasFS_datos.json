@@ -11778,7 +11778,7 @@
           "id": "c1796269944096",
           "nombre": "ticket_pastaspamp_02122026 (1)",
           "fecha": "2026-12-02",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 11250,
           "cats": [
             "Alimentación"
@@ -11833,6 +11833,18 @@
           ],
           "itemCount": 1,
           "lugar": "La casa del queso"
+        },
+        {
+          "id": "c1796316450676",
+          "nombre": "Shell 25 de Mayo",
+          "fecha": "2026-12-03",
+          "persona": "Hogar",
+          "total": 6000,
+          "cats": [
+            "Transporte"
+          ],
+          "itemCount": 1,
+          "lugar": "Shell 25 de Mayo"
         }
       ],
       "items": [
@@ -12065,6 +12077,19 @@
           "uni": "g",
           "marca": "Castelli",
           "lugar": "La casa del queso",
+          "obs": ""
+        },
+        {
+          "id": "i1796316450676",
+          "compId": "c1796316450676",
+          "item": "Nafta Super",
+          "cat": "Transporte",
+          "mon": "ARS",
+          "monto": 6000,
+          "cant": 2.61,
+          "uni": "lt",
+          "marca": "Shell",
+          "lugar": "Shell 25 de Mayo",
           "obs": ""
         }
       ]
