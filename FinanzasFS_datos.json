@@ -11821,6 +11821,18 @@
           ],
           "itemCount": 1,
           "lugar": "La casa del queso"
+        },
+        {
+          "id": "c1796270818443",
+          "nombre": "La casa del queso",
+          "fecha": "2026-12-03",
+          "persona": "Hogar",
+          "total": 2945.86,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "La casa del queso"
         }
       ],
       "items": [
@@ -12039,6 +12051,19 @@
           "cant": 0.37,
           "uni": "kg",
           "marca": "Fox",
+          "lugar": "La casa del queso",
+          "obs": ""
+        },
+        {
+          "id": "i1796270818443",
+          "compId": "c1796270818443",
+          "item": "Aceitunas descarozadas",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2945.86,
+          "cant": 150,
+          "uni": "g",
+          "marca": "Castelli",
           "lugar": "La casa del queso",
           "obs": ""
         }
@@ -12336,7 +12361,8 @@
     "Sertal",
     "Tafirolito",
     "Bahía",
-    "Hidronat"
+    "Hidronat",
+    "Castelli"
   ],
   "tarjetas": [
     {
