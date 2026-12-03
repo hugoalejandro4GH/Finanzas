@@ -11785,6 +11785,18 @@
           ],
           "itemCount": 4,
           "lugar": "Pampers Srl"
+        },
+        {
+          "id": "c1796270022894",
+          "nombre": "Hidronat",
+          "fecha": "2026-12-03",
+          "persona": "Hogar",
+          "total": 8500,
+          "cats": [
+            "Limpieza e Higiene"
+          ],
+          "itemCount": 1,
+          "lugar": "Hidronat"
         }
       ],
       "items": [
@@ -11966,6 +11978,19 @@
           "cant": 2,
           "uni": "un",
           "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i1796270022894",
+          "compId": "c1796270022894",
+          "item": "Pastillas triple acción grandes",
+          "cat": "Limpieza e Higiene",
+          "mon": "ARS",
+          "monto": 8500,
+          "cant": 5,
+          "uni": "unidad",
+          "marca": "Hidronat",
+          "lugar": "Hidronat",
+          "obs": ""
         }
       ]
     }
@@ -12126,7 +12151,8 @@
     "Pampa",
     "Mercería",
     "Farmacia Farmalife",
-    "YPF Don Bosco"
+    "YPF Don Bosco",
+    "Hidronat"
   ],
   "marcas": [
     "Pamp",
@@ -12259,7 +12285,8 @@
     "Pedigree",
     "Sertal",
     "Tafirolito",
-    "Bahía"
+    "Bahía",
+    "Hidronat"
   ],
   "tarjetas": [
     {
