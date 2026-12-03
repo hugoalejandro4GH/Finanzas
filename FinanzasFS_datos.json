@@ -11767,12 +11767,24 @@
           "id": "c1796245348957",
           "nombre": "Seguro Moto",
           "fecha": "2026-12-02",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 18335,
           "cats": [
             "Transporte"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796269944096",
+          "nombre": "ticket_pastaspamp_02122026 (1)",
+          "fecha": "2026-12-02",
+          "persona": "Clarisa",
+          "total": 11250,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 4,
+          "lugar": "Pampers Srl"
         }
       ],
       "items": [
@@ -11906,6 +11918,54 @@
           "cat": "Transporte",
           "mon": "ARS",
           "monto": 18335
+        },
+        {
+          "id": "i17962699440960.032866534316173146",
+          "compId": "c1796269944096",
+          "item": "Ravioles de pollo",
+          "marca": "Pamp",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3900,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i17962699440960.5367529954255333",
+          "compId": "c1796269944096",
+          "item": "Ravioles de verdura",
+          "marca": "Pamp",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3900,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i17962699440960.015650135384933095",
+          "compId": "c1796269944096",
+          "item": "Empanadas para freír",
+          "marca": "Pamp",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 850,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Pampers Srl"
+        },
+        {
+          "id": "i17962699440960.007446722907493597",
+          "compId": "c1796269944096",
+          "item": "Fideos al huevo",
+          "marca": "Pamp",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2600,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Pampers Srl"
         }
       ]
     }
