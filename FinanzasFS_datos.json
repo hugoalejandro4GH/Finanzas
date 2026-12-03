@@ -11797,6 +11797,18 @@
           ],
           "itemCount": 1,
           "lugar": "Hidronat"
+        },
+        {
+          "id": "c1796270501553",
+          "nombre": "Carnicería La esperanza",
+          "fecha": "2026-12-03",
+          "persona": "Hogar",
+          "total": 14753.86,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Carnicería La esperanza"
         }
       ],
       "items": [
@@ -11990,6 +12002,19 @@
           "uni": "unidad",
           "marca": "Hidronat",
           "lugar": "Hidronat",
+          "obs": ""
+        },
+        {
+          "id": "i1796270501553",
+          "compId": "c1796270501553",
+          "item": "Carne molida",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 14753.86,
+          "cant": 1.13,
+          "uni": "kg",
+          "marca": null,
+          "lugar": "Carnicería La esperanza",
           "obs": ""
         }
       ]
