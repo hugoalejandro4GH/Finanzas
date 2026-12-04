@@ -11870,6 +11870,18 @@
           ],
           "itemCount": 1,
           "lugar": "Shell 25 de Mayo"
+        },
+        {
+          "id": "c1796417472736",
+          "nombre": "Avícola Josefina",
+          "fecha": "2026-12-04",
+          "persona": "Hogar",
+          "total": 34000,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Avícola Josefina"
         }
       ],
       "items": [
@@ -12115,6 +12127,19 @@
           "uni": "lt",
           "marca": "Shell",
           "lugar": "Shell 25 de Mayo",
+          "obs": ""
+        },
+        {
+          "id": "i1796417472736",
+          "compId": "c1796417472736",
+          "item": "Milanesa de pollo",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 34000,
+          "cant": 4.25,
+          "uni": "kg",
+          "marca": null,
+          "lugar": "Avícola Josefina",
           "obs": ""
         }
       ]
