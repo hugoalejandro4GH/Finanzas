@@ -8821,6 +8821,18 @@
           ],
           "itemCount": 10,
           "lugar": "Don Gastón"
+        },
+        {
+          "id": "c1796416613148",
+          "nombre": "Avícola Josefina",
+          "fecha": "2026-12-04",
+          "persona": "Hogar",
+          "total": 32000,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Avícola Josefina"
         }
       ],
       "items": [
@@ -11374,6 +11386,19 @@
           "cant": 0.67,
           "uni": "kg",
           "lugar": "Don Gastón"
+        },
+        {
+          "id": "i1796416613148",
+          "compId": "c1796416613148",
+          "item": "Milanesa de pollo",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 32000,
+          "cant": 4,
+          "uni": "kg",
+          "marca": null,
+          "lugar": "Avícola Josefina",
+          "obs": ""
         }
       ]
     },
