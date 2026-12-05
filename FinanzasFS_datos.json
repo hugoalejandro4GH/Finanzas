@@ -11952,6 +11952,18 @@
           ],
           "itemCount": 1,
           "lugar": "Tarjeta Visa NBCH"
+        },
+        {
+          "id": "c1796480987007",
+          "nombre": "Tarjeta Tuya",
+          "fecha": "2026-12-02",
+          "persona": "Hogar",
+          "total": 49259.26,
+          "cats": [
+            "Otros"
+          ],
+          "itemCount": 1,
+          "lugar": "Tarjeta Tuya"
         }
       ],
       "items": [
@@ -12481,6 +12493,19 @@
           "marca": null,
           "lugar": "Tarjeta Visa NBCH",
           "obs": ""
+        },
+        {
+          "id": "i1796480987007",
+          "compId": "c1796480987007",
+          "item": "Tarjeta Tuya",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 49259.26,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Tarjeta Tuya",
+          "obs": ""
         }
       ]
     }
@@ -12645,7 +12670,8 @@
     "Farmacia Farmalife",
     "YPF Don Bosco",
     "Hidronat",
-    "Tarjeta Visa NBCH"
+    "Tarjeta Visa NBCH",
+    "Tarjeta Tuya"
   ],
   "marcas": [
     "Pamp",
