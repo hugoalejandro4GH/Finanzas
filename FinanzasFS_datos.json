@@ -11913,8 +11913,19 @@
           "id": "c1796436611129",
           "nombre": "Luz",
           "fecha": "2026-12-05",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 155068.25,
+          "cats": [
+            "Servicios"
+          ],
+          "itemCount": 1
+        },
+        {
+          "id": "c1796480478911",
+          "nombre": "Agua",
+          "fecha": "2026-12-05",
+          "persona": "Ambos",
+          "total": 28421.82,
           "cats": [
             "Servicios"
           ],
@@ -12427,6 +12438,14 @@
           "cat": "Servicios",
           "mon": "ARS",
           "monto": 155068.25
+        },
+        {
+          "id": "i1796480478911",
+          "compId": "c1796480478911",
+          "item": "Agua",
+          "cat": "Servicios",
+          "mon": "ARS",
+          "monto": 28421.82
         }
       ]
     }
@@ -12505,7 +12524,8 @@
       "1795623109974.9438": true,
       "1795623109974.5603": true,
       "1795623109974.2703": true,
-      "1795623109974.3848": true
+      "1795623109974.3848": true,
+      "1795623109974.6829": true
     }
   },
   "lugares": [
