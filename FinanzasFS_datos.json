@@ -11887,7 +11887,7 @@
           "id": "c1796434830831",
           "nombre": "ticket_dongaston_04122026",
           "fecha": "2026-12-04",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 94322.38,
           "cats": [
             "Alimentación",
@@ -11908,6 +11908,17 @@
           ],
           "itemCount": 1,
           "lugar": "Verdulería Xiomara"
+        },
+        {
+          "id": "c1796436611129",
+          "nombre": "Luz",
+          "fecha": "2026-12-05",
+          "persona": "Ambos",
+          "total": 155068.25,
+          "cats": [
+            "Servicios"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -12408,6 +12419,14 @@
           "marca": null,
           "lugar": "Verdulería Xiomara",
           "obs": ""
+        },
+        {
+          "id": "i1796436611129",
+          "compId": "c1796436611129",
+          "item": "Luz",
+          "cat": "Servicios",
+          "mon": "ARS",
+          "monto": 155068.25
         }
       ]
     }
@@ -12485,7 +12504,8 @@
       "1795623109974.4358": true,
       "1795623109974.9438": true,
       "1795623109974.5603": true,
-      "1795623109974.2703": true
+      "1795623109974.2703": true,
+      "1795623109974.3848": true
     }
   },
   "lugares": [
