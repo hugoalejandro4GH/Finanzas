@@ -11896,6 +11896,18 @@
           ],
           "itemCount": 19,
           "lugar": "Don Gastón"
+        },
+        {
+          "id": "c1796434885716",
+          "nombre": "Verdulería Xiomara",
+          "fecha": "2026-12-04",
+          "persona": "Hogar",
+          "total": 2000,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Verdulería Xiomara"
         }
       ],
       "items": [
@@ -12383,6 +12395,19 @@
           "cant": 1,
           "uni": "un",
           "lugar": "Don Gastón"
+        },
+        {
+          "id": "i1796434885716",
+          "compId": "c1796434885716",
+          "item": "Tomate Cherry",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2000,
+          "cant": 0.5,
+          "uni": "kg",
+          "marca": null,
+          "lugar": "Verdulería Xiomara",
+          "obs": ""
         }
       ]
     }
