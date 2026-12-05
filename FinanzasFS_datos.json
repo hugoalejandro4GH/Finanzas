@@ -11940,6 +11940,18 @@
             "Servicios"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796480815709",
+          "nombre": "Tarjeta Visa NBCH",
+          "fecha": "2026-12-02",
+          "persona": "Hogar",
+          "total": 18192.94,
+          "cats": [
+            "Otros"
+          ],
+          "itemCount": 1,
+          "lugar": "Tarjeta Visa NBCH"
         }
       ],
       "items": [
@@ -12456,6 +12468,19 @@
           "cat": "Servicios",
           "mon": "ARS",
           "monto": 28421.82
+        },
+        {
+          "id": "i1796480815709",
+          "compId": "c1796480815709",
+          "item": "Tarjeta Visa",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 18192.94,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Tarjeta Visa NBCH",
+          "obs": ""
         }
       ]
     }
@@ -12619,7 +12644,8 @@
     "Mercería",
     "Farmacia Farmalife",
     "YPF Don Bosco",
-    "Hidronat"
+    "Hidronat",
+    "Tarjeta Visa NBCH"
   ],
   "marcas": [
     "Pamp",
