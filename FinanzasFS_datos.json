@@ -11882,6 +11882,20 @@
           ],
           "itemCount": 1,
           "lugar": "Avícola Josefina"
+        },
+        {
+          "id": "c1796434830831",
+          "nombre": "ticket_dongaston_04122026",
+          "fecha": "2026-12-04",
+          "persona": "Clarisa",
+          "total": 94322.38,
+          "cats": [
+            "Alimentación",
+            "Otros",
+            "Limpieza e Higiene"
+          ],
+          "itemCount": 19,
+          "lugar": "Don Gastón"
         }
       ],
       "items": [
@@ -12141,6 +12155,234 @@
           "marca": null,
           "lugar": "Avícola Josefina",
           "obs": ""
+        },
+        {
+          "id": "i17964348308310.21698041442637905",
+          "compId": "c1796434830831",
+          "item": "Ac. Cañuelas Ultrarefinado x1,5L",
+          "marca": "Cañuelas",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 6595,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.38135165155472606",
+          "compId": "c1796434830831",
+          "item": "Aquarius Pomelo Rosado x2,25L",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2695,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.7711427612120348",
+          "compId": "c1796434830831",
+          "item": "Arroz Danubio 5/0 x500g",
+          "marca": "Danubio",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1859.9,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.8420971711316818",
+          "compId": "c1796434830831",
+          "item": "Banana",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2732.77,
+          "cant": 1.25,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.04785069621037985",
+          "compId": "c1796434830831",
+          "item": "Berenjena",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1283.55,
+          "cant": 0.43,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.04547901082129002",
+          "compId": "c1796434830831",
+          "item": "Café LV Molido Intenso Arábica x250g",
+          "marca": "LV",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 8975,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.19916868301501245",
+          "compId": "c1796434830831",
+          "item": "Coca Cola x2250cc",
+          "marca": "Coca Cola",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 7390,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.05967565398524144",
+          "compId": "c1796434830831",
+          "item": "Encendedor Candela x25u",
+          "marca": "Candela",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 259.95,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.47757967149464065",
+          "compId": "c1796434830831",
+          "item": "Jamón Cocido Genuino",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 11311.35,
+          "cant": 0.73,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.5873028903182318",
+          "compId": "c1796434830831",
+          "item": "Leche Entera Ilolay LV x1lt",
+          "marca": "Ilolay",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 7940,
+          "cant": 4,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.7624501544511533",
+          "compId": "c1796434830831",
+          "item": "Leche Parc. Descremada Ilolay x1lt",
+          "marca": "Ilolay",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5955,
+          "cant": 3,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.5408473383312918",
+          "compId": "c1796434830831",
+          "item": "Mantecol Clásico Bajo Sodio 250g",
+          "marca": "Mantecol",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 4795,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.36782441387634757",
+          "compId": "c1796434830831",
+          "item": "Minerva Limón x250cc",
+          "marca": "Minerva",
+          "cat": "Limpieza e Higiene",
+          "mon": "ARS",
+          "monto": 1595,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.6419623027394384",
+          "compId": "c1796434830831",
+          "item": "Naranja",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3778.48,
+          "cant": 2.11,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.9865146744237805",
+          "compId": "c1796434830831",
+          "item": "Plusbelle Jabón Fresc Vit Glic 3x120g",
+          "marca": "Plusbelle",
+          "cat": "Limpieza e Higiene",
+          "mon": "ARS",
+          "monto": 3595,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.33387437585118607",
+          "compId": "c1796434830831",
+          "item": "Queso Danbo Tremblay",
+          "marca": "Tremblay",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 15676.38,
+          "cant": 1.31,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.23496689166870988",
+          "compId": "c1796434830831",
+          "item": "Salchichas Paladini x6un",
+          "marca": "Paladini",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1795,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.1769620063969234",
+          "compId": "c1796434830831",
+          "item": "Toddy Crunch Ex Bol de Choc x200g",
+          "marca": "Toddy",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2895,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17964348308310.10333911273407492",
+          "compId": "c1796434830831",
+          "item": "Tomate Triturado Tiempo Libre x950g",
+          "marca": "Tiempo Libre",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3195,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
         }
       ]
     }
@@ -12437,7 +12679,11 @@
     "Tafirolito",
     "Bahía",
     "Hidronat",
-    "Castelli"
+    "Castelli",
+    "LV",
+    "Candela",
+    "Mantecol",
+    "Minerva"
   ],
   "tarjetas": [
     {
