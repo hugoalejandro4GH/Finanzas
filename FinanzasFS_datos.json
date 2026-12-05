@@ -11934,7 +11934,7 @@
           "id": "c1796480478911",
           "nombre": "Agua",
           "fecha": "2026-12-05",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 28421.82,
           "cats": [
             "Servicios"
@@ -11964,6 +11964,18 @@
           ],
           "itemCount": 1,
           "lugar": "Tarjeta Tuya"
+        },
+        {
+          "id": "c1796481243733",
+          "nombre": "ticket_frutosnoa_02122026 (1)",
+          "fecha": "2026-12-02",
+          "persona": "Clarisa",
+          "total": 10850,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 4,
+          "lugar": "Frutos del NOA"
         }
       ],
       "items": [
@@ -12506,6 +12518,54 @@
           "marca": null,
           "lugar": "Tarjeta Tuya",
           "obs": ""
+        },
+        {
+          "id": "i17964812437330.08819236606841341",
+          "compId": "c1796481243733",
+          "item": "Almohaditas de frutilla x250g",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2640,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i17964812437330.9209348021444526",
+          "compId": "c1796481243733",
+          "item": "Copos de maíz sin azúcar x500g",
+          "marca": "Redzy",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2500,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i17964812437330.520222494157562",
+          "compId": "c1796481243733",
+          "item": "Castañas enteras x200g",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 4790,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i17964812437330.5852589935145351",
+          "compId": "c1796481243733",
+          "item": "Maní con sal x250g",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 920,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
         }
       ]
     }
