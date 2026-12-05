@@ -11705,7 +11705,17 @@
           "estado": "pendiente"
         }
       ],
-      "ir": [],
+      "ir": [
+        {
+          "id": 1796480620662,
+          "fecha": "2026-12-02",
+          "fuente": "Sueldo Clarisa",
+          "per": "Clarisa",
+          "mon": "ARS",
+          "monto": 1896409.67,
+          "obs": ""
+        }
+      ],
       "comps": [
         {
           "id": "c1796128236971",
