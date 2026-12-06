@@ -11948,7 +11948,7 @@
           "persona": "Hogar",
           "total": 181929.4,
           "cats": [
-            "Otros"
+            "Tarjetas"
           ],
           "itemCount": 1,
           "lugar": "Tarjeta Visa NBCH"
@@ -12509,7 +12509,7 @@
           "id": "i1796480815709",
           "compId": "c1796480815709",
           "item": "Tarjeta Visa",
-          "cat": "Otros",
+          "cat": "Tarjetas",
           "mon": "ARS",
           "monto": 181929.4,
           "cant": 1,
