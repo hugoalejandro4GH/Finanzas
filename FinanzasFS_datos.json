@@ -11960,7 +11960,7 @@
           "persona": "Hogar",
           "total": 49259.26,
           "cats": [
-            "Otros"
+            "Tarjetas"
           ],
           "itemCount": 1,
           "lugar": "Tarjeta Tuya"
@@ -12522,7 +12522,7 @@
           "id": "i1796480987007",
           "compId": "c1796480987007",
           "item": "Tarjeta Tuya",
-          "cat": "Otros",
+          "cat": "Tarjetas",
           "mon": "ARS",
           "monto": 49259.26,
           "cant": 1,
