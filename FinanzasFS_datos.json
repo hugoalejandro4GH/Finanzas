@@ -11946,7 +11946,7 @@
           "nombre": "Tarjeta Visa NBCH",
           "fecha": "2026-12-02",
           "persona": "Hogar",
-          "total": 18192.94,
+          "total": 181929.4,
           "cats": [
             "Otros"
           ],
@@ -12511,7 +12511,7 @@
           "item": "Tarjeta Visa",
           "cat": "Otros",
           "mon": "ARS",
-          "monto": 18192.94,
+          "monto": 181929.4,
           "cant": 1,
           "uni": "unidad",
           "marca": null,
