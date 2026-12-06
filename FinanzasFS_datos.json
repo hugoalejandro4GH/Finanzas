@@ -11969,13 +11969,25 @@
           "id": "c1796481243733",
           "nombre": "ticket_frutosnoa_02122026 (1)",
           "fecha": "2026-12-02",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 10850,
           "cats": [
             "Alimentación"
           ],
           "itemCount": 4,
           "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "c1796524956709",
+          "nombre": "Pizza Ya",
+          "fecha": "2026-12-05",
+          "persona": "Hogar",
+          "total": 8540,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Pizza Ya"
         }
       ],
       "items": [
@@ -12566,6 +12578,19 @@
           "cant": 1,
           "uni": "un",
           "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i1796524956709",
+          "compId": "c1796524956709",
+          "item": "Empanadas",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 8540,
+          "cant": 7,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Pizza Ya",
+          "obs": ""
         }
       ]
     }
