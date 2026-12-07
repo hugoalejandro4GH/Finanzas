@@ -11988,6 +11988,18 @@
           ],
           "itemCount": 1,
           "lugar": "Pizza Ya"
+        },
+        {
+          "id": "c1796647690163",
+          "nombre": "Pelotero Morenita",
+          "fecha": "2026-12-06",
+          "persona": "Hogar",
+          "total": 10000,
+          "cats": [
+            "Otros"
+          ],
+          "itemCount": 1,
+          "lugar": "Pelotero Morenita"
         }
       ],
       "items": [
@@ -12591,6 +12603,19 @@
           "marca": null,
           "lugar": "Pizza Ya",
           "obs": ""
+        },
+        {
+          "id": "i1796647690163",
+          "compId": "c1796647690163",
+          "item": "Despedida grado Rami",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 10000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Pelotero Morenita",
+          "obs": ""
         }
       ]
     }
@@ -12756,7 +12781,8 @@
     "YPF Don Bosco",
     "Hidronat",
     "Tarjeta Visa NBCH",
-    "Tarjeta Tuya"
+    "Tarjeta Tuya",
+    "Pelotero Morenita"
   ],
   "marcas": [
     "Pamp",
