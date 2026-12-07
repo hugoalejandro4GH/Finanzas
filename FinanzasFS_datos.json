@@ -12000,6 +12000,18 @@
           ],
           "itemCount": 1,
           "lugar": "Pelotero Morenita"
+        },
+        {
+          "id": "c1796684667424",
+          "nombre": "Luigi",
+          "fecha": "2026-12-06",
+          "persona": "Hogar",
+          "total": 11000,
+          "cats": [
+            "Otros"
+          ],
+          "itemCount": 1,
+          "lugar": "Luigi"
         }
       ],
       "items": [
@@ -12616,6 +12628,19 @@
           "marca": null,
           "lugar": "Pelotero Morenita",
           "obs": ""
+        },
+        {
+          "id": "i1796684667426",
+          "compId": "c1796684667424",
+          "item": "Juntada antes de misa",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 11000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Luigi",
+          "obs": ""
         }
       ]
     }
@@ -12782,7 +12807,8 @@
     "Hidronat",
     "Tarjeta Visa NBCH",
     "Tarjeta Tuya",
-    "Pelotero Morenita"
+    "Pelotero Morenita",
+    "Luigi"
   ],
   "marcas": [
     "Pamp",
