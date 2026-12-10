@@ -12012,6 +12012,18 @@
           ],
           "itemCount": 1,
           "lugar": "Luigi"
+        },
+        {
+          "id": "c1796908569844",
+          "nombre": "YPF Don Bosco",
+          "fecha": "2026-12-10",
+          "persona": "Hogar",
+          "total": 45000,
+          "cats": [
+            "Transporte"
+          ],
+          "itemCount": 1,
+          "lugar": "YPF Don Bosco"
         }
       ],
       "items": [
@@ -12640,6 +12652,19 @@
           "uni": "unidad",
           "marca": null,
           "lugar": "Luigi",
+          "obs": ""
+        },
+        {
+          "id": "i1796908569844",
+          "compId": "c1796908569844",
+          "item": "Nafta Infinia",
+          "cat": "Transporte",
+          "mon": "ARS",
+          "monto": 45000,
+          "cant": 2148,
+          "uni": "lt",
+          "marca": "YPF",
+          "lugar": "YPF Don Bosco",
           "obs": ""
         }
       ]
