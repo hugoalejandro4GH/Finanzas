@@ -12048,6 +12048,17 @@
           ],
           "itemCount": 1,
           "lugar": "Armora"
+        },
+        {
+          "id": "c1796944213732",
+          "nombre": "Visa Santander",
+          "fecha": "2026-12-10",
+          "persona": "Ambos",
+          "total": 17783.17,
+          "cats": [
+            "Tarjetas"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -12716,6 +12727,14 @@
           "marca": null,
           "lugar": "Armora",
           "obs": ""
+        },
+        {
+          "id": "i1796944213732",
+          "compId": "c1796944213732",
+          "item": "Visa Santander",
+          "cat": "Tarjetas",
+          "mon": "ARS",
+          "monto": 17783.17
         }
       ]
     }
@@ -12795,7 +12814,8 @@
       "1795623109974.5603": true,
       "1795623109974.2703": true,
       "1795623109974.3848": true,
-      "1795623109974.6829": true
+      "1795623109974.6829": true,
+      "1795623109974.574": true
     }
   },
   "lugares": [
