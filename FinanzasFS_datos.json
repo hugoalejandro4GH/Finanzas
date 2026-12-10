@@ -12036,6 +12036,18 @@
           ],
           "itemCount": 1,
           "lugar": "Shell de Laprida"
+        },
+        {
+          "id": "c1796908769980",
+          "nombre": "Armora",
+          "fecha": "2026-12-10",
+          "persona": "Hogar",
+          "total": 9600,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Armora"
         }
       ],
       "items": [
@@ -12691,6 +12703,19 @@
           "marca": "Shell",
           "lugar": "Shell de Laprida",
           "obs": ""
+        },
+        {
+          "id": "i1796908769980",
+          "compId": "c1796908769980",
+          "item": "Café con medialunas",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 9600,
+          "cant": null,
+          "uni": null,
+          "marca": null,
+          "lugar": "Armora",
+          "obs": ""
         }
       ]
     }
@@ -12858,7 +12883,8 @@
     "Tarjeta Visa NBCH",
     "Tarjeta Tuya",
     "Pelotero Morenita",
-    "Luigi"
+    "Luigi",
+    "Armora"
   ],
   "marcas": [
     "Pamp",
