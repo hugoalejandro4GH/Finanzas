@@ -12024,6 +12024,18 @@
           ],
           "itemCount": 1,
           "lugar": "YPF Don Bosco"
+        },
+        {
+          "id": "c1796908713487",
+          "nombre": "Shell de Laprida",
+          "fecha": "2026-12-10",
+          "persona": "Hogar",
+          "total": 4000,
+          "cats": [
+            "Transporte"
+          ],
+          "itemCount": 1,
+          "lugar": "Shell de Laprida"
         }
       ],
       "items": [
@@ -12666,6 +12678,19 @@
           "marca": "YPF",
           "lugar": "YPF Don Bosco",
           "obs": "Incluye 10% de descuento"
+        },
+        {
+          "id": "i1796908713487",
+          "compId": "c1796908713487",
+          "item": "Nafta Super",
+          "cat": "Transporte",
+          "mon": "ARS",
+          "monto": 4000,
+          "cant": 1.67,
+          "uni": "lt",
+          "marca": "Shell",
+          "lugar": "Shell de Laprida",
+          "obs": ""
         }
       ]
     }
