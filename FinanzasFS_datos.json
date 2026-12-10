@@ -12081,6 +12081,17 @@
             "Servicios"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796944283001",
+          "nombre": "Escuela Ramiro",
+          "fecha": "2026-12-10",
+          "persona": "Ambos",
+          "total": 280800,
+          "cats": [
+            "Educación"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -12773,6 +12784,14 @@
           "cat": "Servicios",
           "mon": "ARS",
           "monto": 43407
+        },
+        {
+          "id": "i1796944283001",
+          "compId": "c1796944283001",
+          "item": "Escuela Ramiro",
+          "cat": "Educación",
+          "mon": "ARS",
+          "monto": 280800
         }
       ]
     }
@@ -12855,7 +12874,8 @@
       "1795623109974.6829": true,
       "1795623109974.574": true,
       "1795623109974.3262": true,
-      "1795623109974.7676": true
+      "1795623109974.7676": true,
+      "1795623109974.2307": true
     }
   },
   "lugares": [
