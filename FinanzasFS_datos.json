@@ -12070,6 +12070,17 @@
             "Donación"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796944228582",
+          "nombre": "Seguridad del barrio",
+          "fecha": "2026-12-10",
+          "persona": "Ambos",
+          "total": 43407,
+          "cats": [
+            "Servicios"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -12754,6 +12765,14 @@
           "cat": "Donación",
           "mon": "ARS",
           "monto": 14000
+        },
+        {
+          "id": "i1796944228582",
+          "compId": "c1796944228582",
+          "item": "Seguridad del barrio",
+          "cat": "Servicios",
+          "mon": "ARS",
+          "monto": 43407
         }
       ]
     }
@@ -12835,7 +12854,8 @@
       "1795623109974.3848": true,
       "1795623109974.6829": true,
       "1795623109974.574": true,
-      "1795623109974.3262": true
+      "1795623109974.3262": true,
+      "1795623109974.7676": true
     }
   },
   "lugares": [
