@@ -12059,6 +12059,17 @@
             "Tarjetas"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796944218843",
+          "nombre": "Aporte médicos sin frentera",
+          "fecha": "2026-12-10",
+          "persona": "Ambos",
+          "total": 14000,
+          "cats": [
+            "Donación"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -12735,6 +12746,14 @@
           "cat": "Tarjetas",
           "mon": "ARS",
           "monto": 17783.17
+        },
+        {
+          "id": "i1796944218843",
+          "compId": "c1796944218843",
+          "item": "Aporte médicos sin frentera",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 14000
         }
       ]
     }
@@ -12815,7 +12834,8 @@
       "1795623109974.2703": true,
       "1795623109974.3848": true,
       "1795623109974.6829": true,
-      "1795623109974.574": true
+      "1795623109974.574": true,
+      "1795623109974.3262": true
     }
   },
   "lugares": [
