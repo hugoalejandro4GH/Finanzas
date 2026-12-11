@@ -12103,6 +12103,28 @@
             "Educación"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796947884411",
+          "nombre": "Inglés Franco",
+          "fecha": "2026-12-11",
+          "persona": "Ambos",
+          "total": 64000,
+          "cats": [
+            "Educación"
+          ],
+          "itemCount": 1
+        },
+        {
+          "id": "c1796947919487",
+          "nombre": "Aporte Clari",
+          "fecha": "2026-12-11",
+          "persona": "Ambos",
+          "total": 15000,
+          "cats": [
+            "Donación"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -12811,6 +12833,22 @@
           "cat": "Educación",
           "mon": "ARS",
           "monto": 64000
+        },
+        {
+          "id": "i1796947884412",
+          "compId": "c1796947884411",
+          "item": "Inglés Franco",
+          "cat": "Educación",
+          "mon": "ARS",
+          "monto": 64000
+        },
+        {
+          "id": "i1796947919487",
+          "compId": "c1796947919487",
+          "item": "Aporte Clari",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 15000
         }
       ]
     }
@@ -12895,7 +12933,9 @@
       "1795623109974.3262": true,
       "1795623109974.7676": true,
       "1795623109974.2307": true,
-      "1795623109974.1462": true
+      "1795623109974.1462": true,
+      "1795623109974.4773": true,
+      "1795623109974.457": true
     }
   },
   "lugares": [
