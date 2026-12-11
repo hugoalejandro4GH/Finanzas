@@ -11584,8 +11584,9 @@
           "desc": "Basquet Ramiro",
           "mon": "ARS",
           "monto": 71500,
-          "vto": 10,
-          "estado": "pendiente"
+          "vto": 30,
+          "obs": "",
+          "estado": "confirmado"
         },
         {
           "id": 1795623109974.767,
@@ -12097,7 +12098,7 @@
           "id": "c1796947882365",
           "nombre": "Inglés Ramiro",
           "fecha": "2026-12-11",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 64000,
           "cats": [
             "Educación"
@@ -12108,7 +12109,7 @@
           "id": "c1796947884411",
           "nombre": "Inglés Franco",
           "fecha": "2026-12-11",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 64000,
           "cats": [
             "Educación"
@@ -12119,7 +12120,7 @@
           "id": "c1796947919487",
           "nombre": "Aporte Clari",
           "fecha": "2026-12-11",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 15000,
           "cats": [
             "Donación"
