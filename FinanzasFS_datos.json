@@ -11589,16 +11589,6 @@
           "estado": "confirmado"
         },
         {
-          "id": 1795623109974.767,
-          "cat": "Deporte y Salud",
-          "tipo": "Fijo",
-          "desc": "Gimnasio Franco ",
-          "mon": "ARS",
-          "monto": 48000,
-          "vto": 10,
-          "estado": "pendiente"
-        },
-        {
           "id": 1795623109974.236,
           "cat": "Deporte y Salud",
           "tipo": "Fijo",
