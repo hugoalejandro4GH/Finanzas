@@ -12053,7 +12053,7 @@
           "id": "c1796944213732",
           "nombre": "Visa Santander",
           "fecha": "2026-12-10",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 17783.17,
           "cats": [
             "Tarjetas"
@@ -12064,7 +12064,7 @@
           "id": "c1796944218843",
           "nombre": "Aporte médicos sin frentera",
           "fecha": "2026-12-10",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 14000,
           "cats": [
             "Donación"
@@ -12075,7 +12075,7 @@
           "id": "c1796944228582",
           "nombre": "Seguridad del barrio",
           "fecha": "2026-12-10",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 43407,
           "cats": [
             "Servicios"
@@ -12086,8 +12086,19 @@
           "id": "c1796944283001",
           "nombre": "Escuela Ramiro",
           "fecha": "2026-12-10",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 280800,
+          "cats": [
+            "Educación"
+          ],
+          "itemCount": 1
+        },
+        {
+          "id": "c1796947882365",
+          "nombre": "Inglés Ramiro",
+          "fecha": "2026-12-11",
+          "persona": "Ambos",
+          "total": 64000,
           "cats": [
             "Educación"
           ],
@@ -12792,6 +12803,14 @@
           "cat": "Educación",
           "mon": "ARS",
           "monto": 280800
+        },
+        {
+          "id": "i1796947882365",
+          "compId": "c1796947882365",
+          "item": "Inglés Ramiro",
+          "cat": "Educación",
+          "mon": "ARS",
+          "monto": 64000
         }
       ]
     }
@@ -12875,7 +12894,8 @@
       "1795623109974.574": true,
       "1795623109974.3262": true,
       "1795623109974.7676": true,
-      "1795623109974.2307": true
+      "1795623109974.2307": true,
+      "1795623109974.1462": true
     }
   },
   "lugares": [
