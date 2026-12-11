@@ -12106,6 +12106,18 @@
             "Donación"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1796953979706",
+          "nombre": "Consultorios Posadas",
+          "fecha": "2026-12-10",
+          "persona": "Hogar",
+          "total": 1000000,
+          "cats": [
+            "Deporte y Salud"
+          ],
+          "itemCount": 1,
+          "lugar": "Consultorios Posadas"
         }
       ],
       "items": [
@@ -12830,6 +12842,19 @@
           "cat": "Donación",
           "mon": "ARS",
           "monto": 15000
+        },
+        {
+          "id": "i1796953979706",
+          "compId": "c1796953979706",
+          "item": "Horarios Dr de la Vega",
+          "cat": "Deporte y Salud",
+          "mon": "ARS",
+          "monto": 1000000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Consultorios Posadas",
+          "obs": "Operación de juanete derecho Clari"
         }
       ]
     }
