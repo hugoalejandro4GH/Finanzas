@@ -12118,6 +12118,18 @@
           ],
           "itemCount": 1,
           "lugar": "Consultorios Posadas"
+        },
+        {
+          "id": "c1797100540913",
+          "nombre": "Peluquería Sergio",
+          "fecha": "2026-12-12",
+          "persona": "Hogar",
+          "total": 15000,
+          "cats": [
+            "Limpieza e Higiene"
+          ],
+          "itemCount": 1,
+          "lugar": "Peluquería Sergio"
         }
       ],
       "items": [
@@ -12855,6 +12867,19 @@
           "marca": null,
           "lugar": "Consultorios Posadas",
           "obs": "Operación de juanete derecho Clari"
+        },
+        {
+          "id": "i1797100540913",
+          "compId": "c1797100540913",
+          "item": "Corte de Pelo",
+          "cat": "Limpieza e Higiene",
+          "mon": "ARS",
+          "monto": 15000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Peluquería Sergio",
+          "obs": ""
         }
       ]
     }
@@ -13030,7 +13055,8 @@
     "Tarjeta Tuya",
     "Pelotero Morenita",
     "Luigi",
-    "Armora"
+    "Armora",
+    "Peluquería Sergio"
   ],
   "marcas": [
     "Pamp",
