@@ -12154,6 +12154,18 @@
           ],
           "itemCount": 1,
           "lugar": "Capilla Guadalupe"
+        },
+        {
+          "id": "c1797173632837",
+          "nombre": "Municipalidad de Resistencia",
+          "fecha": "2026-12-13",
+          "persona": "Hogar",
+          "total": 3000,
+          "cats": [
+            "Transporte"
+          ],
+          "itemCount": 1,
+          "lugar": "Municipalidad de Resistencia"
         }
       ],
       "items": [
@@ -13372,6 +13384,19 @@
           "uni": "unidad",
           "marca": null,
           "lugar": "Capilla Guadalupe",
+          "obs": ""
+        },
+        {
+          "id": "i1797173632837",
+          "compId": "c1797173632837",
+          "item": "EMI",
+          "cat": "Transporte",
+          "mon": "ARS",
+          "monto": 3000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Municipalidad de Resistencia",
           "obs": ""
         }
       ]
