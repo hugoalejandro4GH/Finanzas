@@ -12166,6 +12166,18 @@
           ],
           "itemCount": 1,
           "lugar": "Municipalidad de Resistencia"
+        },
+        {
+          "id": "c1797174086007",
+          "nombre": "Farmacity 9 de julio",
+          "fecha": "2026-12-13",
+          "persona": "Hogar",
+          "total": 10655.67,
+          "cats": [
+            "Limpieza e Higiene"
+          ],
+          "itemCount": 1,
+          "lugar": "Farmacity 9 de julio"
         }
       ],
       "items": [
@@ -13398,6 +13410,19 @@
           "marca": null,
           "lugar": "Municipalidad de Resistencia",
           "obs": ""
+        },
+        {
+          "id": "i1797174086007",
+          "compId": "c1797174086007",
+          "item": "Afeitadora",
+          "cat": "Limpieza e Higiene",
+          "mon": "ARS",
+          "monto": 10655.67,
+          "cant": 4,
+          "uni": "unidad",
+          "marca": "Gillette",
+          "lugar": "Farmacity 9 de julio",
+          "obs": ""
         }
       ]
     }
@@ -13574,7 +13599,8 @@
     "Pelotero Morenita",
     "Luigi",
     "Armora",
-    "Peluquería Sergio"
+    "Peluquería Sergio",
+    "Farmacity 9 de julio"
   ],
   "marcas": [
     "Pamp",
@@ -13719,7 +13745,8 @@
     "Purísima",
     "Nesquik",
     "Panini",
-    "Casancrem"
+    "Casancrem",
+    "Gillette"
   ],
   "tarjetas": [
     {
