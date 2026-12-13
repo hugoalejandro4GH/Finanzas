@@ -12178,6 +12178,18 @@
           ],
           "itemCount": 1,
           "lugar": "Farmacity 9 de julio"
+        },
+        {
+          "id": "c1797174155250",
+          "nombre": "Capilla Guadalupe",
+          "fecha": "2026-12-12",
+          "persona": "Hogar",
+          "total": 4000,
+          "cats": [
+            "Donación"
+          ],
+          "itemCount": 1,
+          "lugar": "Capilla Guadalupe"
         }
       ],
       "items": [
@@ -13422,6 +13434,19 @@
           "uni": "unidad",
           "marca": "Gillette",
           "lugar": "Farmacity 9 de julio",
+          "obs": ""
+        },
+        {
+          "id": "i1797174155250",
+          "compId": "c1797174155250",
+          "item": "Colecta",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 4000,
+          "cant": null,
+          "uni": null,
+          "marca": null,
+          "lugar": "Capilla Guadalupe",
           "obs": ""
         }
       ]
