@@ -12142,6 +12142,18 @@
           ],
           "itemCount": 38,
           "lugar": "Don Gastón"
+        },
+        {
+          "id": "c1797173320486",
+          "nombre": "Capilla Guadalupe",
+          "fecha": "2026-12-13",
+          "persona": "Hogar",
+          "total": 11500,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Capilla Guadalupe"
         }
       ],
       "items": [
@@ -13348,6 +13360,19 @@
           "cant": 0.99,
           "uni": "kg",
           "lugar": "Don Gastón"
+        },
+        {
+          "id": "i1797173320486",
+          "compId": "c1797173320486",
+          "item": "Choripanes más gaseosas",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 11500,
+          "cant": 4,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Capilla Guadalupe",
+          "obs": ""
         }
       ]
     }
