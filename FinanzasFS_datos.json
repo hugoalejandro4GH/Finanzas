@@ -11704,6 +11704,15 @@
           "mon": "ARS",
           "monto": 1647593.17,
           "obs": ""
+        },
+        {
+          "id": 1797260412881,
+          "fecha": "2026-12-07",
+          "fuente": "Sueldo Alejandro",
+          "per": "Alejandro",
+          "mon": "ARS",
+          "monto": 419806.83,
+          "obs": ""
         }
       ],
       "comps": [
