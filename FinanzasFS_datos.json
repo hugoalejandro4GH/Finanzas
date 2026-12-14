@@ -12217,6 +12217,18 @@
           ],
           "itemCount": 1,
           "lugar": "Capilla Guadalupe"
+        },
+        {
+          "id": "c1797260683359",
+          "nombre": "Ypf de la sabin",
+          "fecha": "2026-12-14",
+          "persona": "Hogar",
+          "total": 35000,
+          "cats": [
+            "Casa"
+          ],
+          "itemCount": 1,
+          "lugar": "Ypf de la sabin"
         }
       ],
       "items": [
@@ -13474,6 +13486,19 @@
           "uni": null,
           "marca": null,
           "lugar": "Capilla Guadalupe",
+          "obs": ""
+        },
+        {
+          "id": "i1797260683359",
+          "compId": "c1797260683359",
+          "item": "Gas",
+          "cat": "Casa",
+          "mon": "ARS",
+          "monto": 35000,
+          "cant": 10,
+          "uni": "kg",
+          "marca": "YPF",
+          "lugar": "Ypf de la sabin",
           "obs": ""
         }
       ]
