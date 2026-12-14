@@ -11713,6 +11713,15 @@
           "mon": "ARS",
           "monto": 419806.83,
           "obs": ""
+        },
+        {
+          "id": 1797260525904,
+          "fecha": "2026-12-14",
+          "fuente": "Anses",
+          "per": "Alejandro",
+          "mon": "ARS",
+          "monto": 34342,
+          "obs": ""
         }
       ],
       "comps": [
