@@ -11731,6 +11731,15 @@
           "mon": "ARS",
           "monto": 100000,
           "obs": "Bono Extraordinario "
+        },
+        {
+          "id": 1797376361591,
+          "fecha": "2026-12-01",
+          "fuente": "Tuya recargable",
+          "per": "Alejandro",
+          "mon": "ARS",
+          "monto": 60879,
+          "obs": ""
         }
       ],
       "comps": [
