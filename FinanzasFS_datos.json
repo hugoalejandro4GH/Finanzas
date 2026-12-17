@@ -12247,6 +12247,18 @@
           ],
           "itemCount": 1,
           "lugar": "Ypf de la sabin"
+        },
+        {
+          "id": "c1797525867585",
+          "nombre": "ticket_frutosnoa_16122026 (1)",
+          "fecha": "2026-12-16",
+          "persona": "Clarisa",
+          "total": 16885,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 4,
+          "lugar": "Frutos del NOA"
         }
       ],
       "items": [
@@ -13518,6 +13530,54 @@
           "marca": "YPF",
           "lugar": "Ypf de la sabin",
           "obs": ""
+        },
+        {
+          "id": "i17975258675850.11218794353046402",
+          "compId": "c1797525867585",
+          "item": "Castañas enteras x200g",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 4790,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i17975258675850.27916211101274646",
+          "compId": "c1797525867585",
+          "item": "Copos de maíz sin azúcar x500g",
+          "marca": "Lasfor",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3340,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i17975258675850.2988717676473077",
+          "compId": "c1797525867585",
+          "item": "Nuez entera blanca extra light x200g",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 4680,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i17975258675850.5371275567506563",
+          "compId": "c1797525867585",
+          "item": "Almendras non pareil x100g",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 4075,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
         }
       ]
     }
