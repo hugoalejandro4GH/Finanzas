@@ -12283,6 +12283,18 @@
           ],
           "itemCount": 1,
           "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "c1797526098954",
+          "nombre": "Feria de las Heras",
+          "fecha": "2026-12-16",
+          "persona": "Hogar",
+          "total": 38000,
+          "cats": [
+            "Deporte y Salud"
+          ],
+          "itemCount": 1,
+          "lugar": "Feria de las Heras"
         }
       ],
       "items": [
@@ -13626,6 +13638,19 @@
           "uni": "unidad",
           "marca": null,
           "lugar": "Frutos del NOA",
+          "obs": ""
+        },
+        {
+          "id": "i1797526098954",
+          "compId": "c1797526098954",
+          "item": "Botin para Franco",
+          "cat": "Deporte y Salud",
+          "mon": "ARS",
+          "monto": 38000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Feria de las Heras",
           "obs": ""
         }
       ]
