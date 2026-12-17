@@ -12391,6 +12391,18 @@
           ],
           "itemCount": 1,
           "lugar": "Ypf de la sabin"
+        },
+        {
+          "id": "c1797537992604",
+          "nombre": "Consultorios Posadas",
+          "fecha": "2026-12-17",
+          "persona": "Hogar",
+          "total": 20000,
+          "cats": [
+            "Deporte y Salud"
+          ],
+          "itemCount": 1,
+          "lugar": "Consultorios Posadas"
         }
       ],
       "items": [
@@ -13852,6 +13864,19 @@
           "marca": null,
           "lugar": "Ypf de la sabin",
           "obs": ""
+        },
+        {
+          "id": "i1797537992604",
+          "compId": "c1797537992604",
+          "item": "Consulta traumatólogo",
+          "cat": "Deporte y Salud",
+          "mon": "ARS",
+          "monto": 20000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Consultorios Posadas",
+          "obs": "Dr. De la Vega"
         }
       ]
     }
