@@ -12295,6 +12295,18 @@
           ],
           "itemCount": 1,
           "lugar": "Feria de las Heras"
+        },
+        {
+          "id": "c1797526148140",
+          "nombre": "Hidronat",
+          "fecha": "2026-12-16",
+          "persona": "Hogar",
+          "total": 5000,
+          "cats": [
+            "Limpieza e Higiene"
+          ],
+          "itemCount": 1,
+          "lugar": "Hidronat"
         }
       ],
       "items": [
@@ -13651,6 +13663,19 @@
           "uni": "unidad",
           "marca": null,
           "lugar": "Feria de las Heras",
+          "obs": ""
+        },
+        {
+          "id": "i1797526148140",
+          "compId": "c1797526148140",
+          "item": "Clarificador",
+          "cat": "Limpieza e Higiene",
+          "mon": "ARS",
+          "monto": 5000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Hidronat",
           "obs": ""
         }
       ]
