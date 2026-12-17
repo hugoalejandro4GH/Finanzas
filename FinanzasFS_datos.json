@@ -12291,7 +12291,7 @@
           "persona": "Hogar",
           "total": 38000,
           "cats": [
-            "Deporte y Salud"
+            "Ropa"
           ],
           "itemCount": 1,
           "lugar": "Feria de las Heras"
@@ -13752,7 +13752,7 @@
           "id": "i1797526098954",
           "compId": "c1797526098954",
           "item": "Botin para Franco",
-          "cat": "Deporte y Salud",
+          "cat": "Ropa",
           "mon": "ARS",
           "monto": 38000,
           "cant": 1,
