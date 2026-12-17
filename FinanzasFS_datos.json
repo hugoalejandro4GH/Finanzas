@@ -12331,6 +12331,18 @@
           ],
           "itemCount": 1,
           "lugar": "Avícola Josefina"
+        },
+        {
+          "id": "c1797526461612",
+          "nombre": "La casa del queso",
+          "fecha": "2026-12-14",
+          "persona": "Hogar",
+          "total": 1680,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "La casa del queso"
         }
       ],
       "items": [
@@ -13726,6 +13738,19 @@
           "uni": "kg",
           "marca": null,
           "lugar": "Avícola Josefina",
+          "obs": ""
+        },
+        {
+          "id": "i1797526461612",
+          "compId": "c1797526461612",
+          "item": "Maiz Pisingallo",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1680,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "La casa del queso",
           "obs": ""
         }
       ]
