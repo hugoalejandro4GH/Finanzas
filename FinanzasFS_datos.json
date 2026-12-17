@@ -12343,6 +12343,18 @@
           ],
           "itemCount": 1,
           "lugar": "La casa del queso"
+        },
+        {
+          "id": "c1797526582379",
+          "nombre": "Supermercados Impulso",
+          "fecha": "2026-12-14",
+          "persona": "Hogar",
+          "total": 5461.85,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Supermercados Impulso"
         }
       ],
       "items": [
@@ -13751,6 +13763,19 @@
           "uni": "unidad",
           "marca": null,
           "lugar": "La casa del queso",
+          "obs": ""
+        },
+        {
+          "id": "i1797526582379",
+          "compId": "c1797526582379",
+          "item": "Pan negro",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5461.85,
+          "cant": 1.57,
+          "uni": "kg",
+          "marca": null,
+          "lugar": "Supermercados Impulso",
           "obs": ""
         }
       ]
