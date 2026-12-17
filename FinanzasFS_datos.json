@@ -12319,6 +12319,18 @@
           ],
           "itemCount": 1,
           "lugar": "Avícola Josefina"
+        },
+        {
+          "id": "c1797526381084",
+          "nombre": "Avícola Josefina",
+          "fecha": "2026-12-14",
+          "persona": "Hogar",
+          "total": 18000,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Avícola Josefina"
         }
       ],
       "items": [
@@ -13697,6 +13709,19 @@
           "cat": "Alimentación",
           "mon": "ARS",
           "monto": 16000,
+          "cant": 2,
+          "uni": "kg",
+          "marca": null,
+          "lugar": "Avícola Josefina",
+          "obs": ""
+        },
+        {
+          "id": "i1797526381084",
+          "compId": "c1797526381084",
+          "item": "Pechuga de pollo",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 18000,
           "cant": 2,
           "uni": "kg",
           "marca": null,
