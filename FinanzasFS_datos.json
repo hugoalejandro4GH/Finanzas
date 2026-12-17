@@ -12367,6 +12367,18 @@
           ],
           "itemCount": 1,
           "lugar": "Farmacity 9 de julio"
+        },
+        {
+          "id": "c1797526727889",
+          "nombre": "Feria de las Heras",
+          "fecha": "2026-12-15",
+          "persona": "Hogar",
+          "total": 3000,
+          "cats": [
+            "Otros"
+          ],
+          "itemCount": 1,
+          "lugar": "Feria de las Heras"
         }
       ],
       "items": [
@@ -13802,6 +13814,19 @@
           "marca": "Ibuprofeno",
           "lugar": "Farmacity 9 de julio",
           "obs": "Caja por 10"
+        },
+        {
+          "id": "i1797526727889",
+          "compId": "c1797526727889",
+          "item": "Chupitas",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 3000,
+          "cant": 1,
+          "uni": "paquete",
+          "marca": null,
+          "lugar": "Feria de las Heras",
+          "obs": ""
         }
       ]
     }
