@@ -12259,6 +12259,18 @@
           ],
           "itemCount": 4,
           "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "c1797525879974",
+          "nombre": "ticket_frutosnoa_16122026b",
+          "fecha": "2026-12-16",
+          "persona": "Clarisa",
+          "total": 1690,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Frutos del NOA"
         }
       ],
       "items": [
@@ -13575,6 +13587,18 @@
           "cat": "Alimentación",
           "mon": "ARS",
           "monto": 4075,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i17975258799740.07466080180480528",
+          "compId": "c1797525879974",
+          "item": "Maní japonés clásico x250g",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1690,
           "cant": 1,
           "uni": "un",
           "lugar": "Frutos del NOA"
