@@ -12355,6 +12355,18 @@
           ],
           "itemCount": 1,
           "lugar": "Supermercados Impulso"
+        },
+        {
+          "id": "c1797526649305",
+          "nombre": "Farmacity 9 de julio",
+          "fecha": "2026-12-17",
+          "persona": "Hogar",
+          "total": 10508,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Farmacity 9 de julio"
         }
       ],
       "items": [
@@ -13777,6 +13789,19 @@
           "marca": null,
           "lugar": "Supermercados Impulso",
           "obs": ""
+        },
+        {
+          "id": "i1797526649305",
+          "compId": "c1797526649305",
+          "item": "Ibuprofeno max",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 10508,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": "Ibuprofeno",
+          "lugar": "Farmacity 9 de julio",
+          "obs": "Caja por 10"
         }
       ]
     }
@@ -14100,7 +14125,8 @@
     "Nesquik",
     "Panini",
     "Casancrem",
-    "Gillette"
+    "Gillette",
+    "Ibuprofeno"
   ],
   "tarjetas": [
     {
