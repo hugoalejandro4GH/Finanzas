@@ -12271,6 +12271,18 @@
           ],
           "itemCount": 1,
           "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "c1797526027159",
+          "nombre": "Frutos del NOA",
+          "fecha": "2026-12-16",
+          "persona": "Hogar",
+          "total": -2026.2,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Frutos del NOA"
         }
       ],
       "items": [
@@ -13602,6 +13614,19 @@
           "cant": 1,
           "uni": "un",
           "lugar": "Frutos del NOA"
+        },
+        {
+          "id": "i1797526027159",
+          "compId": "c1797526027159",
+          "item": "Descuento",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": -2026.2,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Frutos del NOA",
+          "obs": ""
         }
       ]
     }
