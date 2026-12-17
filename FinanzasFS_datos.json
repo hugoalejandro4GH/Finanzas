@@ -12252,7 +12252,7 @@
           "id": "c1797525867585",
           "nombre": "ticket_frutosnoa_16122026 (1)",
           "fecha": "2026-12-16",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 16885,
           "cats": [
             "Alimentación"
@@ -12264,7 +12264,7 @@
           "id": "c1797525879974",
           "nombre": "ticket_frutosnoa_16122026b",
           "fecha": "2026-12-16",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 1690,
           "cats": [
             "Alimentación"
@@ -12379,6 +12379,18 @@
           ],
           "itemCount": 1,
           "lugar": "Feria de las Heras"
+        },
+        {
+          "id": "c1797537880156",
+          "nombre": "Ypf de la sabin",
+          "fecha": "2026-12-17",
+          "persona": "Hogar",
+          "total": 5018,
+          "cats": [
+            "Transporte"
+          ],
+          "itemCount": 1,
+          "lugar": "Ypf de la sabin"
         }
       ],
       "items": [
@@ -13826,6 +13838,19 @@
           "uni": "paquete",
           "marca": null,
           "lugar": "Feria de las Heras",
+          "obs": ""
+        },
+        {
+          "id": "i1797537880156",
+          "compId": "c1797537880156",
+          "item": "Nafta Super",
+          "cat": "Transporte",
+          "mon": "ARS",
+          "monto": 5018,
+          "cant": 2.28,
+          "uni": "lt",
+          "marca": null,
+          "lugar": "Ypf de la sabin",
           "obs": ""
         }
       ]
