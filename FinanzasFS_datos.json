@@ -12307,6 +12307,18 @@
           ],
           "itemCount": 1,
           "lugar": "Hidronat"
+        },
+        {
+          "id": "c1797526330801",
+          "nombre": "Avícola Josefina",
+          "fecha": "2026-12-14",
+          "persona": "Hogar",
+          "total": 16000,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Avícola Josefina"
         }
       ],
       "items": [
@@ -13676,6 +13688,19 @@
           "uni": "unidad",
           "marca": null,
           "lugar": "Hidronat",
+          "obs": ""
+        },
+        {
+          "id": "i1797526330801",
+          "compId": "c1797526330801",
+          "item": "Milanesa de pollo",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 16000,
+          "cant": 2,
+          "uni": "kg",
+          "marca": null,
+          "lugar": "Avícola Josefina",
           "obs": ""
         }
       ]
