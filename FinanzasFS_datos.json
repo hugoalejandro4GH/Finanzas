@@ -12412,6 +12412,18 @@
           ],
           "itemCount": 1,
           "lugar": "Consultorios Posadas"
+        },
+        {
+          "id": "c1797676794491",
+          "nombre": "Consultorios Posadas",
+          "fecha": "2026-12-17",
+          "persona": "Hogar",
+          "total": 20000,
+          "cats": [
+            "Deporte y Salud"
+          ],
+          "itemCount": 1,
+          "lugar": "Consultorios Posadas"
         }
       ],
       "items": [
@@ -13886,6 +13898,19 @@
           "marca": null,
           "lugar": "Consultorios Posadas",
           "obs": "Dr. De la Vega"
+        },
+        {
+          "id": "i1797676794491",
+          "compId": "c1797676794491",
+          "item": "Consulta traumatólogo",
+          "cat": "Deporte y Salud",
+          "mon": "ARS",
+          "monto": 20000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Consultorios Posadas",
+          "obs": ""
         }
       ]
     }
