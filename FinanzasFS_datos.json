@@ -12429,7 +12429,7 @@
           "id": "c1797689564245",
           "nombre": "ticket_dongaston_18122026",
           "fecha": "2026-12-18",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 52468.63000000001,
           "cats": [
             "Donación",
@@ -12437,6 +12437,18 @@
           ],
           "itemCount": 18,
           "lugar": "Don Gastón"
+        },
+        {
+          "id": "c1797690160371",
+          "nombre": "ticket_lacasadelqueso_18122026 (1)",
+          "fecha": "2026-12-18",
+          "persona": "Clarisa",
+          "total": 20487.38,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 4,
+          "lugar": "La casa del queso"
         }
       ],
       "items": [
@@ -14140,6 +14152,54 @@
           "cant": 2,
           "uni": "un",
           "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976901603710.7935989781311085",
+          "compId": "c1797690160371",
+          "item": "Choclo cremoso",
+          "marca": "Arcor",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 4579.98,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "La casa del queso"
+        },
+        {
+          "id": "i17976901603710.03129691725547412",
+          "compId": "c1797690160371",
+          "item": "Longaniza calabresa",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 8277.46,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La casa del queso"
+        },
+        {
+          "id": "i17976901603710.5008288866034762",
+          "compId": "c1797690160371",
+          "item": "Queso Magro",
+          "marca": "Tonutti",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5949.95,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La casa del queso"
+        },
+        {
+          "id": "i17976901603710.8990005348789494",
+          "compId": "c1797690160371",
+          "item": "Maíz pisingallo",
+          "marca": "Albo",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1679.99,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La casa del queso"
         }
       ]
     }
@@ -14470,7 +14530,8 @@
     "Don Yeyo",
     "Exquisita",
     "Diversión",
-    "La Virginia"
+    "La Virginia",
+    "Albo"
   ],
   "tarjetas": [
     {
