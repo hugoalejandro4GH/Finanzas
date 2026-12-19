@@ -11740,6 +11740,15 @@
           "mon": "ARS",
           "monto": 60879,
           "obs": ""
+        },
+        {
+          "id": 1797676693949,
+          "fecha": "2026-12-18",
+          "fuente": "Aguinaldo",
+          "per": "Clarisa",
+          "mon": "ARS",
+          "monto": 1000116.33,
+          "obs": ""
         }
       ],
       "comps": [
