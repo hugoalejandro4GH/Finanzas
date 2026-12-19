@@ -12449,6 +12449,17 @@
           ],
           "itemCount": 4,
           "lugar": "La casa del queso"
+        },
+        {
+          "id": "c1797690242843",
+          "nombre": "Plan de pago deuda tasas y servicios ",
+          "fecha": "2026-12-19",
+          "persona": "Ambos",
+          "total": 9182.85,
+          "cats": [
+            "Servicios"
+          ],
+          "itemCount": 1
         }
       ],
       "items": [
@@ -14200,6 +14211,14 @@
           "cant": 1,
           "uni": "un",
           "lugar": "La casa del queso"
+        },
+        {
+          "id": "i1797690242843",
+          "compId": "c1797690242843",
+          "item": "Plan de pago deuda tasas y servicios ",
+          "cat": "Servicios",
+          "mon": "ARS",
+          "monto": 9182.85
         }
       ]
     }
@@ -14286,7 +14305,8 @@
       "1795623109974.2307": true,
       "1795623109974.1462": true,
       "1795623109974.4773": true,
-      "1795623109974.457": true
+      "1795623109974.457": true,
+      "1795623109974.4302": true
     }
   },
   "lugares": [
