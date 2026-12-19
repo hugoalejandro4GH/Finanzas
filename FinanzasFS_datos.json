@@ -12424,6 +12424,19 @@
           ],
           "itemCount": 1,
           "lugar": "Consultorios Posadas"
+        },
+        {
+          "id": "c1797689564245",
+          "nombre": "ticket_dongaston_18122026",
+          "fecha": "2026-12-18",
+          "persona": "Clarisa",
+          "total": 52468.63000000001,
+          "cats": [
+            "Donación",
+            "Alimentación"
+          ],
+          "itemCount": 18,
+          "lugar": "Don Gastón"
         }
       ],
       "items": [
@@ -13911,6 +13924,222 @@
           "marca": null,
           "lugar": "Consultorios Posadas",
           "obs": ""
+        },
+        {
+          "id": "i17976895642450.5456904261493664",
+          "compId": "c1797689564245",
+          "item": "Arroz x1kg",
+          "marca": "Danubio",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 1795,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.13463658650217014",
+          "compId": "c1797689564245",
+          "item": "Arvejas x340g",
+          "marca": "Marolio",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2119.8,
+          "cant": 4,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.27270332548052045",
+          "compId": "c1797689564245",
+          "item": "Azúcar x1kg",
+          "marca": "Leach",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 2759.9,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.6534616115106332",
+          "compId": "c1797689564245",
+          "item": "Bananas ecuatorianas",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5442.6,
+          "cant": 1.88,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.5534947962374734",
+          "compId": "c1797689564245",
+          "item": "Fideos tirabuzón x500g",
+          "marca": "Canale",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 859.95,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.20595310924366705",
+          "compId": "c1797689564245",
+          "item": "Pan para pancho x6u x210g",
+          "marca": "Don Yeyo",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1895,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.27703519840172797",
+          "compId": "c1797689564245",
+          "item": "Flan vainilla x40g",
+          "marca": "Exquisita",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 1791.9,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.9843407427880584",
+          "compId": "c1797689564245",
+          "item": "Gelatina frambuesa x40g",
+          "marca": "Exquisita",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 2319.9,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.9943700905844166",
+          "compId": "c1797689564245",
+          "item": "Galletitas Diversión x400g",
+          "marca": "Diversión",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 2579.95,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.39191652185760595",
+          "compId": "c1797689564245",
+          "item": "Jamón cocido",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 11249.37,
+          "cant": 0.73,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.7797989560814064",
+          "compId": "c1797689564245",
+          "item": "Leche larga vida x1lt",
+          "marca": "La Virginia",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 2919.9,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.3202210191058926",
+          "compId": "c1797689564245",
+          "item": "Morrón rojo",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1369.55,
+          "cant": 0.49,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.12297774232311687",
+          "compId": "c1797689564245",
+          "item": "Naranja",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2171.37,
+          "cant": 2.53,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.4345135657811531",
+          "compId": "c1797689564245",
+          "item": "Papas blancas",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 2439.44,
+          "cant": 3.21,
+          "uni": "kg",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.3535693986862095",
+          "compId": "c1797689564245",
+          "item": "Crema doble x200cc",
+          "marca": "Ilolay",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1985,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.9018337441400807",
+          "compId": "c1797689564245",
+          "item": "Tomate triturado x950g",
+          "marca": "Tiempo Libre",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3195,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.6347472985550824",
+          "compId": "c1797689564245",
+          "item": "Mate cocido s/e x50 saquitos",
+          "marca": "Unión",
+          "cat": "Donación",
+          "mon": "ARS",
+          "monto": 1985,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Don Gastón"
+        },
+        {
+          "id": "i17976895642450.9877497097820053",
+          "compId": "c1797689564245",
+          "item": "Yerba mate 4Flex x500g",
+          "marca": "Unión",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3590,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Don Gastón"
         }
       ]
     }
@@ -14235,7 +14464,13 @@
     "Panini",
     "Casancrem",
     "Gillette",
-    "Ibuprofeno"
+    "Ibuprofeno",
+    "Marolio",
+    "Leach",
+    "Don Yeyo",
+    "Exquisita",
+    "Diversión",
+    "La Virginia"
   ],
   "tarjetas": [
     {
