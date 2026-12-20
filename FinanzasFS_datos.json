@@ -12442,7 +12442,7 @@
           "id": "c1797690160371",
           "nombre": "ticket_lacasadelqueso_18122026 (1)",
           "fecha": "2026-12-18",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 20487.38,
           "cats": [
             "Alimentación"
@@ -12454,12 +12454,24 @@
           "id": "c1797690242843",
           "nombre": "Plan de pago deuda tasas y servicios ",
           "fecha": "2026-12-19",
-          "persona": "Ambos",
+          "persona": "Hogar",
           "total": 9182.85,
           "cats": [
             "Servicios"
           ],
           "itemCount": 1
+        },
+        {
+          "id": "c1797738139415",
+          "nombre": "Rotisería Los Amigos",
+          "fecha": "2026-12-19",
+          "persona": "Hogar",
+          "total": 35000,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Rotisería Los Amigos"
         }
       ],
       "items": [
@@ -14219,6 +14231,19 @@
           "cat": "Servicios",
           "mon": "ARS",
           "monto": 9182.85
+        },
+        {
+          "id": "i1797738139415",
+          "compId": "c1797738139415",
+          "item": "1 lomo completo con fritas",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 35000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Rotisería Los Amigos",
+          "obs": ""
         }
       ]
     }
@@ -14397,7 +14422,8 @@
     "Luigi",
     "Armora",
     "Peluquería Sergio",
-    "Farmacity 9 de julio"
+    "Farmacity 9 de julio",
+    "Rotisería Los Amigos"
   ],
   "marcas": [
     "Pamp",
