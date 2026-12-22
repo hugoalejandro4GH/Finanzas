@@ -12472,6 +12472,18 @@
           ],
           "itemCount": 1,
           "lugar": "Rotisería Los Amigos"
+        },
+        {
+          "id": "c1797972810050",
+          "nombre": "Betiana PSA",
+          "fecha": "2026-12-22",
+          "persona": "Hogar",
+          "total": 28000,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 1,
+          "lugar": "Betiana PSA"
         }
       ],
       "items": [
@@ -14243,6 +14255,19 @@
           "uni": "unidad",
           "marca": null,
           "lugar": "Rotisería Los Amigos",
+          "obs": ""
+        },
+        {
+          "id": "i1797972810050",
+          "compId": "c1797972810050",
+          "item": "Tubo para soda",
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 28000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Betiana PSA",
           "obs": ""
         }
       ]
