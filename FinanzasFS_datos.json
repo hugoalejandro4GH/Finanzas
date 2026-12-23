@@ -12520,6 +12520,18 @@
           ],
           "itemCount": 2,
           "lugar": "Electro Líneas"
+        },
+        {
+          "id": "c1798031283232",
+          "nombre": "ticket_frigoporc_22122026",
+          "fecha": "2026-12-22",
+          "persona": "Clarisa",
+          "total": 55907.5,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 4,
+          "lugar": "Frigoporc"
         }
       ],
       "items": [
@@ -14557,6 +14569,54 @@
           "cant": 1,
           "uni": "un",
           "lugar": "Electro Líneas"
+        },
+        {
+          "id": "i17980312832320.8249568448513319",
+          "compId": "c1798031283232",
+          "item": "Carré con hueso",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 11692,
+          "cant": 1.48,
+          "uni": "kg",
+          "lugar": "Frigoporc"
+        },
+        {
+          "id": "i17980312832320.8918464320386786",
+          "compId": "c1798031283232",
+          "item": "Chorizo puro cerdo",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 7998,
+          "cant": 0.86,
+          "uni": "kg",
+          "lugar": "Frigoporc"
+        },
+        {
+          "id": "i17980312832320.7343787128772871",
+          "compId": "c1798031283232",
+          "item": "Bondiola sin hueso",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 28927.5,
+          "cant": 3.045,
+          "uni": "kg",
+          "lugar": "Frigoporc"
+        },
+        {
+          "id": "i17980312832320.7279470884217878",
+          "compId": "c1798031283232",
+          "item": "Costilla económica",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 7290,
+          "cant": 1.215,
+          "uni": "kg",
+          "lugar": "Frigoporc"
         }
       ]
     }
@@ -14738,7 +14798,8 @@
     "Farmacity 9 de julio",
     "Rotisería Los Amigos",
     "Super Roma",
-    "Electro Líneas"
+    "Electro Líneas",
+    "Frigoporc"
   ],
   "marcas": [
     "Pamp",
