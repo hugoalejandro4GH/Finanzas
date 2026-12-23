@@ -12508,6 +12508,18 @@
           ],
           "itemCount": 7,
           "lugar": "La llave del Chaco"
+        },
+        {
+          "id": "c1798031131330",
+          "nombre": "ticket_electrolineas_22122026 (1)",
+          "fecha": "2026-12-22",
+          "persona": "Clarisa",
+          "total": 27795,
+          "cats": [
+            "Casa"
+          ],
+          "itemCount": 2,
+          "lugar": "Electro Líneas"
         }
       ],
       "items": [
@@ -14521,6 +14533,30 @@
           "cant": 1,
           "uni": "un",
           "lugar": "La llave del Chaco"
+        },
+        {
+          "id": "i17980311313300.9657674872740594",
+          "compId": "c1798031131330",
+          "item": "Cinta métrica 5mts",
+          "marca": "Jadever",
+          "cat": "Casa",
+          "mon": "ARS",
+          "monto": 18251.14,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Electro Líneas"
+        },
+        {
+          "id": "i17980311313300.8895840557606388",
+          "compId": "c1798031131330",
+          "item": "Proyector 30W LD IP65 120 negro",
+          "marca": null,
+          "cat": "Casa",
+          "mon": "ARS",
+          "monto": 9543.86,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Electro Líneas"
         }
       ]
     }
@@ -14701,7 +14737,8 @@
     "Peluquería Sergio",
     "Farmacity 9 de julio",
     "Rotisería Los Amigos",
-    "Super Roma"
+    "Super Roma",
+    "Electro Líneas"
   ],
   "marcas": [
     "Pamp",
@@ -14860,7 +14897,8 @@
     "Ajec",
     "Muresco",
     "Camicar",
-    "Mabra"
+    "Mabra",
+    "Jadever"
   ],
   "tarjetas": [
     {
