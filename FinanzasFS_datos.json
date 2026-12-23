@@ -12496,6 +12496,18 @@
           ],
           "itemCount": 12,
           "lugar": "Super Roma"
+        },
+        {
+          "id": "c1798031116990",
+          "nombre": "ticket_lallave_22122026 (1)",
+          "fecha": "2026-12-22",
+          "persona": "Clarisa",
+          "total": 39175.30000000001,
+          "cats": [
+            "Otros"
+          ],
+          "itemCount": 7,
+          "lugar": "La llave del Chaco"
         }
       ],
       "items": [
@@ -14425,6 +14437,90 @@
           "cant": 3.08,
           "uni": "kg",
           "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980311169900.3372485191598962",
+          "compId": "c1798031116990",
+          "item": "Cartas Uno",
+          "marca": "Mattel",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 14981.844338190138,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La llave del Chaco"
+        },
+        {
+          "id": "i17980311169900.28248590925148664",
+          "compId": "c1798031116990",
+          "item": "Juego de mesa Uno No Mercy",
+          "marca": "Mattel",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 19215.386685969996,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La llave del Chaco"
+        },
+        {
+          "id": "i17980311169900.5700628920967079",
+          "compId": "c1798031116990",
+          "item": "Cinta adhesiva de papel 18mm x 50mts",
+          "marca": "Ajec",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 2426.3536844061136,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La llave del Chaco"
+        },
+        {
+          "id": "i17980311169900.7151810166682662",
+          "compId": "c1798031116990",
+          "item": "Papel afiche fantasía Stitch Gold 70x160",
+          "marca": "Muresco",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 986.7090771462049,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La llave del Chaco"
+        },
+        {
+          "id": "i17980311169900.5156644980764712",
+          "compId": "c1798031116990",
+          "item": "Papel afiche fantasía Capi Espacio 70x100",
+          "marca": "Muresco",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 756.2054771276241,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La llave del Chaco"
+        },
+        {
+          "id": "i17980311169900.6025928120359226",
+          "compId": "c1798031116990",
+          "item": "Papel forrar fantasía 50x70",
+          "marca": "Camicar",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 808.7845614687046,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La llave del Chaco"
+        },
+        {
+          "id": "i17980311169900.6728470955292983",
+          "compId": "c1798031116990",
+          "item": "Bolsa camiseta 40x50",
+          "marca": "Mabra",
+          "cat": "Otros",
+          "mon": "ARS",
+          "monto": 0.01617569122937409,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "La llave del Chaco"
         }
       ]
     }
@@ -14759,7 +14855,12 @@
     "Exquisita",
     "Diversión",
     "La Virginia",
-    "Albo"
+    "Albo",
+    "Mattel",
+    "Ajec",
+    "Muresco",
+    "Camicar",
+    "Mabra"
   ],
   "tarjetas": [
     {
