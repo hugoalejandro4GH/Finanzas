@@ -12484,6 +12484,18 @@
           ],
           "itemCount": 1,
           "lugar": "Betiana PSA"
+        },
+        {
+          "id": "c1798031094621",
+          "nombre": "ticket_superroma_22122026",
+          "fecha": "2026-12-22",
+          "persona": "Clarisa",
+          "total": 45816.59,
+          "cats": [
+            "Alimentación"
+          ],
+          "itemCount": 12,
+          "lugar": "Super Roma"
         }
       ],
       "items": [
@@ -14269,6 +14281,150 @@
           "marca": null,
           "lugar": "Betiana PSA",
           "obs": ""
+        },
+        {
+          "id": "i17980310946210.7974209008802545",
+          "compId": "c1798031094621",
+          "item": "Sandía postre",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1499.99,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.49681498109372424",
+          "compId": "c1798031094621",
+          "item": "Ananá Paraguay",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5999.98,
+          "cant": 2,
+          "uni": "un",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.29770655366569176",
+          "compId": "c1798031094621",
+          "item": "Melón Brulinda",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 6999.99,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.9257835183608957",
+          "compId": "c1798031094621",
+          "item": "Banana (con oferta)",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 4559.53,
+          "cant": 2.28,
+          "uni": "kg",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.9253444790076656",
+          "compId": "c1798031094621",
+          "item": "Kiwi",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5249.99,
+          "cant": 0.525,
+          "uni": "kg",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.9720400590870435",
+          "compId": "c1798031094621",
+          "item": "Cebolla",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1879.98,
+          "cant": 1.88,
+          "uni": "kg",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.0054417879475265885",
+          "compId": "c1798031094621",
+          "item": "Morrón rojo",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3149.99,
+          "cant": 0.63,
+          "uni": "kg",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.01861387832181982",
+          "compId": "c1798031094621",
+          "item": "Naranja oferta x10u",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1999.99,
+          "cant": 1,
+          "uni": "un",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.9307415139228902",
+          "compId": "c1798031094621",
+          "item": "Cereza chilena",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3480,
+          "cant": 0.29,
+          "uni": "kg",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.5106060512891958",
+          "compId": "c1798031094621",
+          "item": "Manzana roja",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 5559.99,
+          "cant": 1.39,
+          "uni": "kg",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.882264725040997",
+          "compId": "c1798031094621",
+          "item": "Tomate redondo",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 3999.99,
+          "cant": 0.8,
+          "uni": "kg",
+          "lugar": "Super Roma"
+        },
+        {
+          "id": "i17980310946210.3805830947585036",
+          "compId": "c1798031094621",
+          "item": "Papa blanca (con oferta)",
+          "marca": null,
+          "cat": "Alimentación",
+          "mon": "ARS",
+          "monto": 1437.17,
+          "cant": 3.08,
+          "uni": "kg",
+          "lugar": "Super Roma"
         }
       ]
     }
@@ -14448,7 +14604,8 @@
     "Armora",
     "Peluquería Sergio",
     "Farmacity 9 de julio",
-    "Rotisería Los Amigos"
+    "Rotisería Los Amigos",
+    "Super Roma"
   ],
   "marcas": [
     "Pamp",
