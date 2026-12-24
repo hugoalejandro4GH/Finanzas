@@ -12489,7 +12489,7 @@
           "id": "c1798031094621",
           "nombre": "ticket_superroma_22122026",
           "fecha": "2026-12-22",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 45816.59,
           "cats": [
             "Alimentación"
@@ -12501,7 +12501,7 @@
           "id": "c1798031116990",
           "nombre": "ticket_lallave_22122026 (1)",
           "fecha": "2026-12-22",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 39175.30000000001,
           "cats": [
             "Otros"
@@ -12513,7 +12513,7 @@
           "id": "c1798031131330",
           "nombre": "ticket_electrolineas_22122026 (1)",
           "fecha": "2026-12-22",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 27795,
           "cats": [
             "Casa"
@@ -12525,13 +12525,25 @@
           "id": "c1798031283232",
           "nombre": "ticket_frigoporc_22122026",
           "fecha": "2026-12-22",
-          "persona": "Clarisa",
+          "persona": "Hogar",
           "total": 55907.5,
           "cats": [
             "Alimentación"
           ],
           "itemCount": 4,
           "lugar": "Frigoporc"
+        },
+        {
+          "id": "c1798113531130",
+          "nombre": "Camaño",
+          "fecha": "2026-12-23",
+          "persona": "Hogar",
+          "total": 14000,
+          "cats": [
+            "Vivienda"
+          ],
+          "itemCount": 1,
+          "lugar": "Camaño"
         }
       ],
       "items": [
@@ -14617,6 +14629,19 @@
           "cant": 1.215,
           "uni": "kg",
           "lugar": "Frigoporc"
+        },
+        {
+          "id": "i1798113531132",
+          "compId": "c1798113531130",
+          "item": "Pan dulce 600gr",
+          "cat": "Vivienda",
+          "mon": "ARS",
+          "monto": 14000,
+          "cant": 1,
+          "uni": "unidad",
+          "marca": null,
+          "lugar": "Camaño",
+          "obs": ""
         }
       ]
     }
@@ -14799,7 +14824,8 @@
     "Rotisería Los Amigos",
     "Super Roma",
     "Electro Líneas",
-    "Frigoporc"
+    "Frigoporc",
+    "Camaño"
   ],
   "marcas": [
     "Pamp",
